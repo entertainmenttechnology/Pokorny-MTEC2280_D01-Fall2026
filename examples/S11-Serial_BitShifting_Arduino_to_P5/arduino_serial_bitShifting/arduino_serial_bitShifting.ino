@@ -24,7 +24,7 @@ uint8_t outByte = 0;  //byte to hold button states, 8 bits for 8 buttons
 
 void setup() 
 {
-  Serial.begin(115200); //open serial port at 9600bps
+  Serial.begin(115200); //open serial port
 
   for (int i = 0; i < 8; i++)  //for every button pin...
   {
